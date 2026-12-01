@@ -1,0 +1,340 @@
+{
+ "_checked": "2026-12-01 (live fetch; quotes are verbatim from the listed source pages)",
+ "VoiceGun": {
+  "kind": "voice",
+  "source": "https://widget.voicegun.ai/",
+  "quotes": [
+   "Give your website a voice.",
+   "Paste your link. In about three minutes, Riya learns your pages and starts talking to your visitors.",
+   "5 free test minutes · No signup · No card"
+  ],
+  "flow": "Website → Build → Try Riya → Choose plan → Pay → Account",
+  "user_framing": "5-minute trial/demo, then purchase (not a free plan)"
+ },
+ "MachineAvatars": {
+  "kind": "voice-avatar",
+  "hq": "India",
+  "sources": [
+   "https://machineavatars.com/ (pricing URL redirects here)",
+   "ad copy"
+  ],
+  "free": "No free plan stated on site",
+  "trial": "Ads: '🎁 14 Days Free Trial' (3 ads), 'Start your free trial today' (1 ad). Site: no trial terms shown",
+  "card": "not stated",
+  "paid_entry": "Plan prices not published on site. Assisted Setup '₹7,500 ₹2000 Limited period offer'",
+  "cta_site": [
+   "Request a Demo",
+   "Book a Demo",
+   "Get Started (DIY Setup)",
+   "Talk to our team (Assisted Setup)"
+  ],
+  "cta_ads": "Mostly 'Book a Free Demo' via Messenger/WhatsApp/lead form",
+  "quotes": [
+   "AI Sales Chatbot For Your Website That Talks to Your Customers",
+   "95% website visitors leave without taking action.",
+   "Choose Avatar & Voice",
+   "Drop a single line of code (or use our app) to go live on any page",
+   "our language engine currently supports 40+ tongues"
+  ]
+ },
+ "Minimoes": {
+  "kind": "voice-avatar",
+  "sources": [
+   "https://minimoes.com/",
+   "https://minimoes.com/pricing",
+   "https://minimoes.com/quiz"
+  ],
+  "free": "The Free plan (1 Twin, 50 conversations a month) needs no card.",
+  "trial": "14-day free trial on Starter and Business. Card required. Cancel before the trial ends and you are not charged. During the trial, usage is limited to 3 Twins, 3 projects and 870 conversations.",
+  "card": "Trial: card required. Free plan: no card",
+  "paid_entry": "Starter $29/mo (3 Twins, 870 credits/month); Business $149/mo; Enterprise $590/mo",
+  "upsell": "Business unlocks 'Actions: Shopify, Stripe, Calendly, Slack', 'Custom CSS, no watermark'",
+  "voice_on_free": "not stated",
+  "ad_landing": "minimoes.com/quiz: 'Give your website a face. 4 quick questions. Get your free Mascot Blueprint.'",
+  "quotes": [
+   "A 3D AI mascot that talks to your visitors for you.",
+   "14-day free trial · Cancel anytime · Live in 5 minutes",
+   "It talks, listens, sells and books on your site, your app or your stream."
+  ]
+ },
+ "Avarole": {
+  "kind": "voice-avatar",
+  "sources": [
+   "https://avarole.com/pricing",
+   "https://avarole.com/avarole-agent (ad landing via gtm.qorden.ai)"
+  ],
+  "free": "Free gives you a one-time trial: 30 minutes, 10 avatars and 25 MB of knowledge storage.",
+  "trial": "Free plan = '30 minutes, once'",
+  "card": "not stated",
+  "paid_entry": "Starter $29/month (300 min/month); Business $59 (750 min); Professional $499 (8,100 min); AI Team $1,699 (32,400 min)",
+  "overage": "extra minutes $0.0967 / $0.0787 / $0.0616 / $0.0524 per minute on Starter / Business / Professional / AI Team. 'The Free plan has no extra minutes.'",
+  "upsell": "Starter 'adds lead capture, standard knowledge base and basic analytics'",
+  "quotes": [
+   "Real-time voice conversation with a natural face, a matching voice and lip-sync, so visitors talk instead of typing.",
+   "The agent answers first, in 24 languages."
+  ]
+ },
+ "Web Salesperson": {
+  "kind": "voice+text",
+  "hq": "Malaysia (My AI Business Sdn Bhd)",
+  "sources": [
+   "https://websalesperson.ai/"
+  ],
+  "free": "USD 0 forever — no card. 'Free gives you typed chat that reads your website. Lead capture and voice start on Silver.'",
+  "demo": "Try it with your website. Type your website and hear how the AI would answer your customers. No signup or credit card needed to try.",
+  "trial": "none (free plan + demo)",
+  "card": "no card for free plan or demo",
+  "paid_entry": "Silver USD 29/mo billed yearly (USD 348/yr); meta description says USD 39/month monthly. 'Talks out loud in 30+ languages. Visitors speak, AI answers by voice'",
+  "upsell": "Pro USD 149/mo yearly (meta: USD 169 monthly, 'coming soon'): follow-up emails, WhatsApp, CRM, broadcasts",
+  "guarantee": "30-day refund guarantee",
+  "quotes": [
+   "Try it free first — pay only when you're happy.",
+   "This is exactly what your own customers would hear on your website — no sign-up needed."
+  ]
+ },
+ "Text": {
+  "kind": "text",
+  "note": "Text (text.com), the company behind LiveChat and ChatBot.com",
+  "sources": [
+   "https://www.text.com/try-ai-agent/",
+   "https://www.text.com/pricing/",
+   "https://www.text.com/meet-your-ai-sales-agent/",
+   "https://www.text.com/capture-leads-cut-costs/"
+  ],
+  "demo": "Paste your URL to create a personalized preview. ... Try it without signing up, your site stays untouched. 'Paste your URL and test the AI Agent with no card and no signup ... When you're ready to put it to work for real, sign up, a 14-day free trial is waiting for you.'",
+  "trial": "14-day free trial",
+  "card": "Pricing page: 'Free to start. No card needed.'",
+  "paid_entry": "Essential $19 monthly per user (billed yearly; 1 AI Agent, 10 AI resolutions); Growth $79 per user (10 AI Agents, 200 AI resolutions); Enterprise custom",
+  "ad_landing_ctas": [
+   "Test your AI Agent",
+   "Try instant demo",
+   "Interview me / Test my skills (Cyber Week page)",
+   "Test for free"
+  ],
+  "quotes": [
+   "Try an AI Agent built from your website.",
+   "In under a minute, you can: Chat as a customer, see it handle real questions; Watch it recommend from your catalog"
+  ]
+ },
+ "Tidio": {
+  "kind": "text",
+  "sources": [
+   "https://www.tidio.com/pricing/",
+   "https://www.tidio.com/lp/3am-sale/",
+   "https://www.tidio.com/lp/convert-your-traffic/"
+  ],
+  "free": "Free $0/mo: 50 human conversations and 100 Flows visitors per month + 'a one-time quota of 50 Lyro AI conversations ... it doesn't renew'",
+  "trial": "All paid plans come with a 7-day free trial, no credit card required ... during the trial you get Growth features with Lyro AI.",
+  "card": "no",
+  "paid_entry": "Starter $33/mo; Growth from $63/mo; Plus from $300/mo + usage; Premium contact sales",
+  "addons": "Voice $16/mo (phone channel for inbox); No Tidio branding $20/mo; Flows $24/mo",
+  "demo_mechanic": "3AM page: 'Free to start. Lyro reads your website in about a minute, so you can check its answers before saving it.' CTA 'Build my Lyro' · 'No credit card required'",
+  "quotes": [
+   "Never lose the 3AM sale again.",
+   "Don't buy more traffic. Convert it.",
+   "$66K in sales. While the team was asleep."
+  ]
+ },
+ "CrafterQ": {
+  "kind": "text",
+  "sources": [
+   "https://crafterq.ai/pricing",
+   "https://crafterq.ai/ai-agents-for-websites"
+  ],
+  "free": "Free $0: 1 Agent, 1 User, 75 Messages (per month)",
+  "trial": "none (free plan)",
+  "card": "Free plan (no credit card required)",
+  "paid_entry": "Solo $29/mo (750 messages); Team $99; Business $399",
+  "upsell": "Remove 'Powered by CrafterQ' $79/month; +1,000 messages $19/month",
+  "quotes": [
+   "Turn Your Website Into a Conversational AI Experience",
+   "Try now. No credit card required. Go live in minutes."
+  ]
+ },
+ "Homeflow": {
+  "kind": "text",
+  "vertical": "UK estate agents",
+  "sources": [
+   "https://get.homeflow.co.uk/estate-agent-live-chat/"
+  ],
+  "free": "none stated",
+  "trial": "none stated",
+  "card": "n/a",
+  "paid_entry": "not published",
+  "cta": "Book your demo",
+  "quotes": [
+   "Live in 10 minutes, one line of code",
+   "Turn your website into your hardest-working negotiator."
+  ]
+ },
+ "Kavchat": {
+  "kind": "text (scripted; AI optional)",
+  "hq": "Israel",
+  "sources": [
+   "https://kavchat.com/pricing/",
+   "https://kavchat.com/start/"
+  ],
+  "free": "$0 forever: 150 conversations per month, up to 3 scripts. No credit card required.",
+  "trial": "Try Premium free for 14 days, with no credit card required. Your trial starts when the bot goes live on your website",
+  "paid_entry": "Premium $39 per month",
+  "note": "'Does the bot use AI? Not by default. The bot answers only from the script you write' — AI answers only on Premium with your own OpenAI/Anthropic/Gemini key"
+ },
+ "OpsYogi": {
+  "kind": "text (inside a wider CRO/SEO platform)",
+  "sources": [
+   "https://opsyogi.com/pricing",
+   "https://opsyogi.com/ai-website-chat"
+  ],
+  "trial": "14-day free trial · 30-day money-back guarantee",
+  "card": "not stated for trial ('No Credit Card Required' refers to its free audit tools)",
+  "paid_entry": "Plans start at $19/month with 1 AI Employee and 200 AI actions a month; more are $0.25 each.",
+  "cta": "Start Free Trial / Try the Live Chat"
+ },
+ "Proxxie": {
+  "kind": "text",
+  "sources": [
+   "https://www.theproxxie.com/"
+  ],
+  "trial": "Every new account gets a 14-day free trial. No credit card required.",
+  "paid_entry": "Solo $47/mo or $39/mo billed $470 yearly",
+  "note": "also sells agency plans with white-label on Growth and Pro (those ads excluded)"
+ },
+ "Maurie AI": {
+  "kind": "text (inside small-business suite)",
+  "sources": [
+   "https://maurieai.com/pricing",
+   "https://maurieai.com/features/ai-agents"
+  ],
+  "free": "Free forever: 1 AI agent, 50 AI messages / month",
+  "paid_entry": "Starter $49 / month billed annually ($588 / year)",
+  "upsell": "One agent is included on Free. File training, voice, handoff, attachments, and bookings start on Starter",
+  "addons": "Remove Maurie AI Branding $99 /mo; auto-recharge $25 per 1,000 messages",
+  "cta": "Get started for free"
+ },
+ "Chatnestly": {
+  "kind": "text (website + WhatsApp)",
+  "sources": [
+   "https://chatnestly.online/"
+  ],
+  "free": "$0: 100 conversations / month, 1,000 messages / month",
+  "card": "No credit card required · Set up in minutes",
+  "paid_entry": "Starter $29 → $16 USD / month (discounted)"
+ },
+ "Leadgrab": {
+  "kind": "text (done-for-you)",
+  "sources": [
+   "https://leadgrab.ai/ai-chat-agent/"
+  ],
+  "trial": "30-Day Free Trial · No Setup Fee · Cancel Anytime",
+  "guarantee": "Increase your booked leads by 10% in 30 days, or keep testing it free until it does.",
+  "mechanic": "On a quick 15-minute setup call we'll show LeadGrab handling a chat for your business and start your 30-day free trial.",
+  "paid_entry": "not published"
+ },
+ "SiteSpeakAI": {
+  "kind": "text",
+  "sources": [
+   "https://sitespeak.ai/pricing"
+  ],
+  "free": "30 message credits / month, 1 AI Agent. The Free plan has no time limit ... The Free plan needs no card.",
+  "trial": "Every paid plan starts with a 7-day free trial.",
+  "paid_entry": "Starter $29/month (1k message credits; Remove 'Powered By')"
+ },
+ "DeS AI Commerce Agent": {
+  "kind": "text (Shopify app)",
+  "sources": [
+   "https://apps.shopify.com/eshop_ai_dev"
+  ],
+  "free": "Free plan available",
+  "paid_entry": "Starter $29.99 / month (1,200 Sessions / month)",
+  "proof": "Rating 5.0 (3 reviews)"
+ },
+ "Delta Media Group": {
+  "kind": "text (AI Chat inside a real-estate website/CRM platform)",
+  "sources": [
+   "ad copy only (site blocks automated access)"
+  ],
+  "paid_entry": "not stated in its AI Chat ads",
+  "cta": "Learn more"
+ },
+ "Mainstay Front Desk": {
+  "kind": "text (website lead capture)",
+  "hq": "Hillsboro, Ohio",
+  "sources": [
+   "ad 2563290060804818 copy"
+  ],
+  "trial": "Free for 14 days. No contract.",
+  "paid_entry": "From $49/month after.",
+  "cta": "Call now (ad button); copy links mainstayfrontdesk.com"
+ },
+ "Rubitcube": {
+  "kind": "voice (agency-built)",
+  "hq": "UAE",
+  "sources": [
+   "ad 4599369596997583 copy"
+  ],
+  "offer": "Meet Ria, Rubitcube's website voice agent for UAE businesses ... Tell us about your business to request a free demo.",
+  "cta": "See details (Messenger)",
+  "paid_entry": "not stated"
+ },
+ "Tapin AI": {
+  "kind": "text (WhatsApp + website chat)",
+  "sources": [
+   "ad 1744648284311485 copy"
+  ],
+  "offer": "Free demo: your AI receptionist ... replies 24/7 on WhatsApp & website chat",
+  "cta": "Send WhatsApp message",
+  "paid_entry": "not stated"
+ },
+ "Insitee (via Adency)": {
+  "kind": "text",
+  "sources": [
+   "ad 4563943383924304 copy (Instagram creator account)"
+  ],
+  "offer": "Try Insitee for free — link in bio. Takes just 2 minutes to install.",
+  "cta": "Visit Instagram profile",
+  "paid_entry": "not stated"
+ },
+ "Zipchat": {
+  "kind": "text (e-commerce AI agent)",
+  "hq": "Italy",
+  "sources": [
+   "https://www.zipchat.ai/pricing",
+   "https://www.zipchat.ai/preview"
+  ],
+  "demo": "Free AI agent preview ... Enter your website and see it work on your brand in seconds. 'No credit card · Ready in seconds' — then 'Your preview is ready. Tell us where to send it. You will see it right after.' (First name, Work email, Phone required)",
+  "trial": "7-day free trial on every plan. 30-day money-back guarantee.",
+  "card": "preview: no card; trial: not stated",
+  "paid_entry": "Starter $64 per month billed annually ($768/yr): 750 replies per month (around 300 conversations)",
+  "upsell": "$240 / $480 / $960 per month tiers; Extra replies: $49 for 250 replies; Unlimited from $2,100/month",
+  "cta_ads": "Learn more → /preview, /demo, homepage"
+ },
+ "Smartsupp": {
+  "kind": "text (live chat + AI shopping assistant 'Mira')",
+  "hq": "Czech Republic",
+  "sources": [
+   "https://www.smartsupp.com/pricing/",
+   "https://www.smartsupp.com/mira-ai-shopping-assistant/"
+  ],
+  "free": "Free $0: 25 conversations per month (live chat)",
+  "trial": "14-day free trial. No credit card needed.",
+  "card": "no",
+  "paid_entry": "AI agent from $19 / month (100 AI conversations / month); live-chat Solo $17 / month",
+  "upsell": "Extra 100 AI conversations $36 / month ($29 with yearly billing); Multi AI agents from $59 / month",
+  "quotes": [
+   "Set up your AI shopping assistant in less than 5 minutes",
+   "Trying our shopping assistant is free of charge. No credit card required."
+  ],
+  "ad_offer": "EN ads: 'Popular version from $0.47/day ($14/month) ... 14 days to try for free'; 'from €0.16 per conversation'"
+ },
+ "Wizybot": {
+  "kind": "text (Shopify/WhatsApp AI sales chat)",
+  "hq": "Colombia",
+  "sources": [
+   "https://wizybot.com/"
+  ],
+  "trial": "'Empieza prueba gratuita' (free trial; length not stated)",
+  "cta": "Empieza prueba gratuita / ¡Agenda un Demo ahora!",
+  "paid_entry": "not published on homepage",
+  "note": "Spanish-language ads only; none live"
+ }
+}
