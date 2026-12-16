@@ -1,0 +1,21 @@
+VOTES
+D1 Law: keep ours, first wave everywhere. ChatGPT's Size 3 ignored 166,972 US law offices; at Size and Site 4, its own model ranks family law #4. Meta says immigration-lawyer consultation ads need no social-issue authorization (https://www.facebook.com/business/help/313752069181919). SRA-regulated firms must publish probate and immigration prices online (https://www.sra.org.uk/solicitors/guidance/transparency-in-price-and-service/). Areas: US family, estate planning; Canada immigration lawyers and consultants; UK wills/probate, immigration, family.
+D2 Venues: middle. One US creative in month 1; own campaign in wave 2 if it wins. Not UK or Canada (small pools). Couples' first question, "is my date free?", lives in booking software, not on pages Riya learns.
+D3 UK estate and letting agents: keep ours, first wave, Housing-declared. Meta lists the UK under its housing rules (https://www.facebook.com/business/help/1198401317374558), so declaring costs only unused controls. Homeflow ran 20 live ads selling AI chat to UK agents (1 Dec).
+D4 US design-build: middle. A creative in the US remodel ad set; spring installs get sold in winter.
+D5 Canadian private schools: keep ours, second wave, timed to autumn open houses.
+D6 Resellers: keep ours, none in month 1. One agency ad; retarget agencies that paste a link with the Scale plan.
+D7: keep ours, demote both. Homeowners lost the 25D solar credit after 2025 (https://www.irs.gov/credits-deductions/residential-clean-energy-credit); dealer sites usually bundle chat; buyers start on marketplaces.
+D8 Roofing: middle, US only as a creative. Canadian roofing slows in winter; $7.53 UK clicks signal low lead value.
+
+FIRST WAVE (US $3,300; UK $1,500 including $500 Housing; Canada $1,200)
+US: 1 kitchen and bath remodelers (roofing, design-build creatives); 2 planned HVAC/plumbing replacements; 3 family and estate-planning law.
+Canada: 1 furnace and heat-pump installers; 2 renovation contractors; 3 immigration lawyers and consultants.
+UK: 1 boiler and heat-pump installers; 2 solicitors; 3 estate and letting agents.
+Change my mind: if the US venue or design-build creative books qualified demos at half the remodel cost by day 14, it replaces law.
+
+COUNTS (no official independent-venue count exists)
+US venues: 26,882 WeddingWire listings, 50 states plus DC (directory, all types including hotels, 15-16 Dec 2026, https://www.weddingwire.com/wedding-venues).
+UK venues: GOV.UK approved-premises list for England and Wales (HM Passport Office, updated 17 Oct 2025): 7,182 premises; 6,068 then unexpired, about 4,570 of them neither hotels nor council buildings (my name filter) (https://assets.publishing.service.gov.uk/media/68f2165ee8e4040c38a3cff9/Venue_Report.ods). Bridebook claims "over 5,000" (directory).
+Canada venues outside Quebec: 2,472 WeddingWire.ca listings (Ontario 1,199, BC 524, Alberta 445, others 304). Directory; 16 Dec 2026.
+US design-build: no official count. All landscaping: 123,326 private employer establishments, NAICS 561730 (BLS QCEW 2025 annual average, https://data.bls.gov/cew/data/api/2025/a/industry/561730.csv). 41% of residential-serving respondents offer design-build (Aspire/Thrive 2025 survey, n=1,010, commercial-skewed, https://downloads.ctfassets.net/3cnw7q4l5405/7d8NiPTDAqDAW2PDDD4aVD/7878ce4699537297f5a365302552626b/2025_Landscape_Industry_Report.pdf), so 50,000 at most (estimate). California: 12,684 current C-27 landscaping licences (CSLB file 5 Nov 2026, tallied by https://www.laconstructioncompliance.com/tools/contractor-license-lookup/).

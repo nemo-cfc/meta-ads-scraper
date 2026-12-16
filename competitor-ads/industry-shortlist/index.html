@@ -1,0 +1,248 @@
+<title>VoiceGun industry shortlist</title>
+<meta name="claude:search" content="A research comparison page for VoiceGun's Meta ad targeting. It sets a ChatGPT deep-research industry ranking against our own research and a five-advisor council's votes, then lists the first industries to target in the US, Canada and the UK. Pale ice-blue page with ranked market lists, vote bars, before-and-after score bars and source tables. Also called an industry shortlist, targeting memo or research reconciliation.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e4f4f9);--soft:light-dark(#3f5d69,#a9cad5);
+--card:light-dark(#ffffff,#0c3242);--line:light-dark(#b7d8e3,#1f4d5e);--pink:#ff2e7e;--pinkt:light-dark(#c20d4f,#ff7aa9);
+--deep:light-dark(#06222e,#dff1f7);--onDeep:light-dark(#dff1f7,#06222e);--mid:light-dark(#9cc9d8,#2f6577);
+--blue:light-dark(#3a6fd8,#4aa8d8);--onBlue:light-dark(#ffffff,#06222e);--gray:light-dark(#cfdbe0,#33505c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.fig b,.rk{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:0 0 16px;max-width:20ch}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 10px}
+h3{font-size:19px;line-height:1.2;margin:0 0 10px}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--pink);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;max-width:68ch;color:var(--soft)}
+.small{font-size:14px;color:var(--soft)}
+.hero{padding-top:clamp(36px,6vw,80px)}
+.date{font-size:14px;color:var(--soft);margin-bottom:14px}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding:4px 0 2px;margin-top:22px}
+.scroll a{flex:none;text-decoration:none;font-size:14px;font-weight:500;padding:9px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.scroll a:focus-visible,.btn:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.markets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.mk{background:var(--card);border-radius:18px;padding:18px 18px 14px;border:1px solid var(--line)}
+.mk h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mk h3 span{font:500 13px Inter,sans-serif;color:var(--soft)}
+.mk ol{list-style:none;margin:0;padding:0}
+.mk li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 10px;padding:12px 0;border-top:1px solid var(--line)}
+.rk{font-size:26px;line-height:1;color:var(--pinkt)}
+.mk li b{display:block;font-weight:600;line-height:1.3}
+.mk li i{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:2px}
+.ev{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.ev span{font-size:12.5px;line-height:1;padding:6px 8px;border-radius:7px;background:var(--bg);white-space:nowrap}
+.ev span.hi{background:var(--pink);color:#06222e;font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.fig{padding:4px 0}
+.fig b{display:block;font-size:clamp(30px,3.6vw,42px);line-height:1}
+.fig span{display:block;font-size:14px;color:var(--soft);margin-top:6px;max-width:28ch}
+.deep{background:var(--deep);color:var(--onDeep)}
+.deep .small,.deep .lede{color:color-mix(in srgb,var(--onDeep) 78%,transparent)}
+.agree{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 28px;margin-top:22px}
+.agree div b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:19px;line-height:1.25;margin-bottom:6px}
+.agree div p{font-size:15px;margin:0;color:color-mix(in srgb,var(--onDeep) 82%,transparent)}
+.split{display:grid;gap:14px;margin-top:22px}
+.d{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:10px 26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.d h3{margin-bottom:6px}
+.d .tag{display:inline-block;font:600 13px Inter,sans-serif;padding:5px 9px;border-radius:7px;margin:0 0 10px;background:var(--pink);color:#06222e}
+.d .tag.mid{background:var(--mid);color:var(--ink)}
+.d .tag.no{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.d p{font-size:15px}
+.pos{display:grid;gap:8px;font-size:14.5px}
+.pos div{padding:10px 12px;border-radius:12px;background:var(--bg)}
+.pos div b{font-weight:600}
+.votes{margin-top:4px}
+.vbar{display:flex;gap:2px;height:30px;border-radius:9px;overflow:hidden;background:var(--card)}
+.vbar span{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden}
+.v1{background:var(--pink);color:#06222e}.v2{background:var(--blue);color:var(--onBlue)}.v3{background:var(--gray);color:var(--ink)}
+.vbar span.miss{background:transparent;color:var(--soft);border:1px dashed var(--line)}
+.vkey{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin-top:8px}
+.vkey i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.who{font-size:13.5px;color:var(--soft);margin-top:8px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:22px}
+.bars{display:grid;gap:12px}
+.br .nm{display:flex;justify-content:space-between;gap:8px;font-size:14.5px;font-weight:500;margin-bottom:5px}
+.br .nm span{color:var(--soft);font-weight:400;white-space:nowrap}
+.track{position:relative;height:12px;border-radius:6px;background:color-mix(in srgb,var(--line) 60%,transparent);margin-bottom:3px}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:6px}
+.track .old{background:var(--blue)}.track .new{background:var(--pink)}
+.tip{position:fixed;z-index:20;pointer-events:none;max-width:280px;background:var(--deep);color:var(--onDeep);font-size:13px;line-height:1.4;padding:7px 10px;border-radius:8px;opacity:0;transition:opacity .08s}
+.tip.on{opacity:1}
+[data-tip]{cursor:default}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--soft);margin:14px 0 0}
+.legend i{display:inline-block;width:18px;height:8px;border-radius:4px;margin-right:6px;vertical-align:1px}
+ul.tight{margin:10px 0 0;padding-left:20px}ul.tight li{margin:4px 0;font-size:15px}
+.tw{overflow-x:auto;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.gap{display:flex;align-items:center;gap:8px;min-width:150px}
+.gap .ax{position:relative;flex:1;height:10px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:5px}
+.gap .ax:before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--soft)}
+.gap .ax i{position:absolute;top:0;bottom:0;border-radius:5px}
+.gap b{font-weight:600;font-size:13.5px;width:48px;text-align:right;font-variant-numeric:tabular-nums}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.ck{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.ck .st{display:inline-block;font-size:12.5px;font-weight:600;padding:4px 8px;border-radius:6px;margin-bottom:8px;background:var(--bg)}
+.ck .st.ok{background:var(--mid)}.ck .st.bad{background:var(--pink);color:#06222e}
+.ck p{font-size:14.5px;margin:0}
+.plan td:last-child{text-align:right}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin-top:18px}
+.rules p{font-size:15px;margin:0}
+.rules b{font-weight:600}
+.src{columns:2;column-gap:32px;margin:14px 0 0;padding-left:18px;font-size:14px}
+.src li{margin:0 0 6px;break-inside:avoid;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--soft)}
+@media(max-width:980px){.markets{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.agree{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.d,.cols,.checks,.rules{grid-template-columns:minmax(0,1fr)}.agree{grid-template-columns:minmax(0,1fr)}.src{columns:1}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-size:12.5px}.stack td:empty{display:none}.gap{min-width:0}}
+.dax{position:relative;height:18px;margin:2px 0 4px}
+.dax:before{content:"";position:absolute;left:0;right:0;top:8px;height:2px;background:color-mix(in srgb,var(--line) 80%,transparent)}
+.dax .seg{position:absolute;top:7px;height:4px;border-radius:2px;background:var(--soft)}
+.dax .dot{position:absolute;top:2px;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--bg)}
+.dax .old{background:var(--blue)}.dax .new{background:var(--pink)}
+.ticks{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);border-top:1px solid var(--line);padding-top:4px}
+.ck h3{font-size:16px;margin:0 0 6px}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<header class="band hero" id="first">
+<div class="wrap">
+<p class="date">Notes compared on 16 Dec 2026: ChatGPT deep research, our research and a five-advisor council</p>
+<h1 id="headline">HEADLINE</h1>
+<p class="lede" id="lede">LEDE</p>
+<div class="markets" id="markets"></div>
+<div class="figs" id="figs"></div>
+<nav class="scroll" aria-label="Sections"><a href="#agree">Where they agree</a><a href="#split">Where they split</a><a href="#rerun">Re-run with our data</a><a href="#evidence">Evidence check</a><a href="#prices">Prices</a><a href="#plan">January plan</a><a href="#test">What would change it</a><a href="#sources">Sources</a></nav>
+</div>
+</header>
+
+<section class="band deep" id="agree">
+<div class="wrap">
+<h2>Where both studies agree</h2>
+<p class="lede">These points held in our research, in ChatGPT's and in every advisor's vote. They need no further test.</p>
+<div class="agree" id="agreeList"></div>
+</div>
+</section>
+
+<section class="band" id="split">
+<div class="wrap">
+<h2>Where they split, and how the council voted</h2>
+<p class="lede" id="splitLede">SPLIT LEDE</p>
+<div class="vkey"><span><i class="v1"></i>First wave</span><span><i class="v2"></i>Test or second wave</span><span><i class="v3"></i>Skip or not now</span></div>
+<div class="split" id="splitList"></div>
+</div>
+</section>
+
+<section class="band" id="rerun">
+<div class="wrap">
+<h2>ChatGPT's own model, re-run with figures we measured</h2>
+<p class="lede">ChatGPT scored 45 industries from 1 to 5 on seven weighted criteria. Its maths is correct: we re-computed all 135 scores and ranks and found no error. Where it had no data, it scored a neutral 3 or took a figure from a blog. We changed only those inputs, and only where we hold a measured figure. Every judgment stayed as ChatGPT made it.</p>
+<div class="cols">
+<div>
+<h3>United States</h3>
+<div class="bars" id="barsUS"></div>
+</div>
+<div>
+<h3>United Kingdom</h3>
+<div class="bars" id="barsUK"></div>
+</div>
+</div>
+<div class="legend"><span><i style="background:var(--blue)"></i>ChatGPT's score</span><span><i style="background:var(--pink)"></i>With our figures</span><span>Scale 3.0 to 5.0</span></div>
+<div class="cols">
+<div>
+<h3>What we swapped in</h3>
+<ul class="tight" id="swaps"></ul>
+</div>
+<div>
+<h3>What it changes</h3>
+<ul class="tight" id="swapResult"></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band deep" id="evidence">
+<div class="wrap">
+<h2>How the evidence compares</h2>
+<p class="lede">The two studies drew on different data, so where they overlap is a useful check. The prices and counts agree closely, and the disagreements come from the judgment scores.</p>
+<div class="tw" style="color:var(--ink)"><table class="stack" id="methods"><thead><tr><th>What</th><th>ChatGPT deep research</th><th>Our research</th><th>Council</th></tr></thead><tbody></tbody></table></div>
+</div>
+</section>
+
+<section class="band" id="prices">
+<div class="wrap">
+<h2>Same keywords, two sources</h2>
+<p class="lede" id="priceLede">PRICE LEDE</p>
+<div class="tw"><table class="stack" id="cpc"><thead><tr><th>US keyword</th><th>ChatGPT</th><th>Ours</th><th>Gap</th></tr></thead><tbody></tbody></table></div>
+<p class="small" style="margin-top:10px">ChatGPT's figures are copied from its keyword ledger. Where it printed several, the one closest to ours is used. Ours are Google Ads averages for the whole US, pulled through DataForSEO on 15 Dec 2026.</p>
+<h3 style="margin-top:28px">Business counts and claims</h3>
+<div class="checks" id="checks"></div>
+</div>
+</section>
+
+<section class="band deep" id="plan">
+<div class="wrap">
+<h2 id="planTitle">January plan</h2>
+<p class="lede" id="planLede">PLAN LEDE</p>
+<div class="tw" style="color:var(--ink)"><table class="plan" id="planTable"><thead><tr><th>Campaign</th><th>Ad set</th><th>Per day</th></tr></thead><tbody></tbody></table></div>
+<div class="rules" id="rules"></div>
+</div>
+</section>
+
+<section class="band" id="test">
+<div class="wrap">
+<h2>What would change the order</h2>
+<p class="lede" id="testLede">TEST LEDE</p>
+<div class="rules" id="testRules"></div>
+</div>
+</section>
+
+<section class="band" id="sources" style="padding-top:0">
+<div class="wrap">
+<h2>Sources</h2>
+<ol class="src" id="srcList"></ol>
+<footer style="margin-top:22px">The ChatGPT report is the user's own file, VoiceGun-Research.html, dated 15 Dec 2026. Council members are AI advisors working in this session, and their quoted facts were checked where marked. Vendor studies are named as vendor studies.</footer>
+</div>
+</section>
+
+<script>
+{
+
+const D={"headline": "Remodelers, heating installers and law firms go first in all three markets", "lede": "ChatGPT's deep research and ours agree on the trades. They split on law: ChatGPT ranked family law tenth in the US because it had no count of law firms and scored the gap as average. Given the Census count of 166,972 law offices, its own model moves family law to fourth. All five advisors put lawyers in their first wave. Venues, estate agents and private schools wait for a test or a later wave.", "markets": [{"name": "United States", "note": "first wave", "items": [{"n": "Kitchen & bath remodelers", "sub": "Roofing rides along as one ad in this ad set", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #1", "hi": false}]}, {"n": "Planned HVAC & plumbing installs", "sub": "Replacements and new systems, not emergency call-outs", "ev": [{"t": "Council 4/5", "hi": true}, {"t": "ChatGPT #2", "hi": false}]}, {"n": "Family & estate-planning law", "sub": "Immigration practices too, with plain service copy", "ev": [{"t": "Council 4/5 + 1 test", "hi": true}, {"t": "ChatGPT #10 → #4 with our count", "hi": false}]}]}, {"name": "Canada", "note": "outside Quebec", "items": [{"n": "Renovation contractors", "sub": "Kitchen, bath and whole-home", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #1", "hi": false}]}, {"n": "Furnace & heat-pump installers", "sub": "Replacements and heat-pump switches", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #2", "hi": false}]}, {"n": "Lawyers & immigration consultants", "sub": "Immigration 3 votes; family and wills 2", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #20–22", "hi": false}]}]}, {"name": "United Kingdom", "note": "first wave", "items": [{"n": "Boiler & heat-pump installers", "sub": "'Boiler replacement' clicks cost $21.38", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #2 → tied #1", "hi": false}]}, {"n": "Solicitors: family, wills & probate", "sub": "SRA rules make firms publish prices Riya can read out", "ev": [{"t": "Council 5/5", "hi": true}, {"t": "ChatGPT #16 → #11", "hi": false}]}, {"n": "Kitchen & bathroom fitters", "sub": "Two advisors chose estate & letting agents instead", "ev": [{"t": "Council 3/5", "hi": true}, {"t": "ChatGPT #1", "hi": false}]}]}], "figs": [{"b": "135 of 135", "s": "ChatGPT scores we re-computed. The arithmetic has no errors; the inputs are judgment calls."}, {"b": "0.89", "s": "Rank agreement between ChatGPT's and our click prices on 22 identical US keywords."}, {"b": "1.5%", "s": "Median gap between the two studies' Census business counts, across 25 industries."}, {"b": "5 of 5", "s": "Advisors who put lawyers in their first wave, against ChatGPT's ranking."}], "agree": [{"b": "Renovation and heating installs lead", "p": "Kitchen and bath remodelers and planned heating and plumbing installs top ChatGPT's list in all three markets and sit in every advisor's first wave. Buyers compare quotes on contractors' own websites, often after hours."}, {"b": "Emergencies belong to the phone", "p": "Someone with a burst pipe calls. ChatGPT ranks emergency HVAC and plumbing #30 in the US against #2 for planned installs, even though 'emergency plumber' costs $78.78 a click."}, {"b": "Booking-led businesses gain little", "p": "Salons, restaurants and gyms book through apps and reservation tools. ChatGPT ranks them in its bottom seven; their clicks are cheap (UK hair salon $0.82, restaurants $0.41)."}, {"b": "Money and health need care", "p": "Insurance, lending and clinics run into Meta's special ad categories and privacy limits, so neither study puts them in a first wave."}, {"b": "Count owners who paste, not clicks", "p": "Both say to measure an owner trying the demo on their own site, then paying and staying. A click from a homeowner is worth nothing to VoiceGun."}, {"b": "Resellers need their own pitch", "p": "Web agencies and managed-IT firms would resell VoiceGun, not use it. Both treat them as a separate offer; the council says not in month one."}], "splitLede": "Eight disagreements went to a second council vote. The five advisors had ChatGPT's report, our data and each other's first-round answers. Each bar shows how the five voted; hover a segment for names.", "split": [{"id": "D1", "title": "Law firms", "tag": "First wave", "tagc": "", "verdict": "First wave in all three markets. Start with family law and estate planning (wills and probate in the UK). Immigration practices split the vote 3 to 2. Meta's own examples list an ad for immigration lawyers' consultations as needing no political authorisation, so they can be included with plain service copy.", "votes": [{"k": "f", "n": 4, "who": "Media buyer, agency lead, vertical strategist, UK/Canada specialist"}, {"k": "t", "n": 1, "who": "Skeptic: test law against venues in the US first"}], "who": "Practice areas: family 5 of 5, estate or wills and probate 5, immigration 3, conveyancing 2, personal injury 0.", "cg": "US family law #10, PI #12, immigration #24, estate planning #31. Scored with no count of US law firms (a neutral 3) and marked down for sensitivity and incumbents like Smith.ai.", "ours": "Top three in the US and UK. 166,972 US law offices (Census 2022). 'Divorce lawyer' $35.72 a click; UK 'divorce solicitors' $39.49.", "ev": "Firms already pay for website chat: Blazeo's managed chat starts at $49 a month and Smith.ai bills per chat. Meta's review page lists 'Contact our expert immigration lawyers… Call us for a consultation' as an ad that needs no authorisation in the US, Canada and UK."}, {"id": "D2", "title": "Wedding & event venues", "tag": "Second wave", "tagc": "mid", "verdict": "Second wave, and first in line if a month-one industry fails by day 14. Engagement season (January to March) helps, but couples' first question, 'is my date free?', sits in booking software Riya can't read.", "votes": [{"k": "t", "n": 5, "who": "All five; skeptic and vertical strategist would run one US venue ad in month one"}], "who": "Two advisors would test one US venue ad in month one. None wants venues in Canada or the UK yet.", "cg": "US #5 (4.10), Canada #3, UK #3. No venue count, so Size defaulted to 3.", "ours": "'Wedding venues near me' costs $2.85 a click for 246,000 searches a month; UK 'wedding venues' $3.15. Directories take the search.", "ev": "With our click prices ChatGPT's model drops venues to #9 in the US and UK. Counts: 26,882 US WeddingWire listings (all types); 7,182 approved premises in England and Wales."}, {"id": "D3", "title": "UK estate & letting agents", "tag": "Not in month one", "tagc": "no", "verdict": "Not in month one, by 3 votes to 2. If they come later, give them their own campaign declared under Meta's Housing category (4 of 5 say declare).", "votes": [{"k": "f", "n": 2, "who": "Vertical strategist, UK/Canada specialist"}, {"k": "s", "n": 3, "who": "Media buyer, skeptic, agency lead"}], "who": "First wave: vertical strategist, UK/Canada specialist. Not now: media buyer, skeptic, agency lead.", "cg": "UK #35 (3.25): portals own discovery; housing flag risk.", "ours": "In our UK top three: Renters' Rights Act changes send landlords to agents with questions, and Homeflow had 20 live Meta ads selling AI chat to UK agents on 1 Dec.", "ev": "Meta's Housing category covers UK audiences and names 'real estate and house hunting services'. A Housing campaign must stand alone, so it would get about $10 a day. 'Estate agents' clicks cost $4.95; buyers start on Rightmove and Zoopla."}, {"id": "D4", "title": "US landscaping & design-build", "tag": "Second wave", "tagc": "mid", "verdict": "Second wave in February or March, design-build and hardscape only. Two advisors would add one design-build ad to the remodel ad set now.", "votes": [{"k": "f", "n": 2, "who": "Agency lead, vertical strategist: one design-build ad inside the remodel ad set"}, {"k": "t", "n": 3, "who": "Media buyer, skeptic, UK/Canada specialist"}], "who": "Nobody wants lawn care: job software already bundles AI receptionists.", "cg": "US #4 (4.20).", "ours": "'Landscaping companies near me' costs $7.61 a click; with it ChatGPT's model moves landscaping to #5 (4.00). 537,970 landscaping businesses have no employees.", "ev": "123,326 employer establishments (BLS 2025). About 41% of residential firms offer design-build (Aspire survey, n=1,010), so 50,000 at most."}, {"id": "D5", "title": "Canadian private schools", "tag": "Skip for now", "tagc": "no", "verdict": "Skip for now; revisit in August, before autumn open houses.", "votes": [{"k": "t", "n": 2, "who": "Vertical strategist, UK/Canada specialist: second wave in August"}, {"k": "s", "n": 3, "who": "Media buyer, skeptic, agency lead"}], "who": "Skip: media buyer, skeptic, agency lead. August: vertical strategist, UK/Canada specialist.", "cg": "Canada #5 (3.95).", "ours": "Not ranked: a small pool that buys by committee.", "ev": "Ontario lists 1,685 private schools, 137 online-only. Education is a social-issue topic on Meta in Canada. Finalsite, used by 7,000+ schools, sells its own Ask AI."}, {"id": "D6", "title": "Resellers: web agencies and managed IT", "tag": "Not in month one", "tagc": "no", "verdict": "No reseller campaign in month one. Add one ad for the Scale plan ($29.90 a site) and follow up anyone who pastes several sites.", "votes": [{"k": "t", "n": 1, "who": "Agency lead: a pooled campaign only if white-label and a multi-client dashboard exist"}, {"k": "s", "n": 4, "who": "Media buyer, skeptic, vertical strategist, UK/Canada specialist"}], "who": "The agency lead's condition (white-label, client dashboard, recurring referral fee) isn't in VoiceGun's offer today.", "cg": "A separate UK reseller campaign (web agencies UK #4, managed IT #6).", "ours": "Better as resellers than users, with a separate offer.", "ev": "About $6,000 can't carry another campaign through Meta's learning phase. 95% of UK computer consultancies have fewer than 10 staff (ONS)."}, {"id": "D7", "title": "Solar installers and used-car dealers", "tag": "Demote", "tagc": "no", "verdict": "Demote both.", "votes": [{"k": "s", "n": 5, "who": "All five"}], "who": "Unanimous.", "cg": "US solar #11, used-car dealers #9.", "ours": "Both demoted.", "ev": "The 25D homeowner solar credit is not allowed for spending after 2025 (IRS), and residential installs fell 24% year on year in Q3 2026 (SEIA). Dealer stock changes daily, dealer platforms bundle chat, and finance questions risk Meta's US financial category."}, {"id": "D8", "title": "Roofing", "tag": "US only, as an ad", "tagc": "mid", "verdict": "US only: one roofing ad inside the remodel ad set, first to get its own ad set if another fails. Not Canada (winter) or the UK (95% of roofers have under 10 staff; clicks $7.53).", "votes": [{"k": "f", "n": 3, "who": "Media buyer and vertical strategist (as an ad); agency lead (own US slot)"}, {"k": "t", "n": 2, "who": "Skeptic, UK/Canada specialist: second wave, US only"}], "who": "No advisor wants a roofing campaign in Canada or the UK.", "cg": "US #3, Canada #4, UK #5.", "ours": "'Roof replacement' costs $37.70 a click in the US. 63% of roofers' home pages have no after-hours way to book (Artificial Outreach).", "ev": "UK 'roofers near me' $7.53. Canada has 3,713 roofing firms with staff."}], "barsUS": [{"n": "Kitchen & bath remodeling", "o": 4.8, "w": 4.8, "or": 1, "wr": 1}, {"n": "Family law", "o": 3.85, "w": 4.05, "or": 10, "wr": 4}, {"n": "Landscaping & design-build", "o": 4.2, "w": 4.0, "or": 4, "wr": 5}, {"n": "Personal injury law", "o": 3.8, "w": 4.0, "or": 12, "wr": 6}, {"n": "Wedding & event venues", "o": 4.1, "w": 3.9, "or": 5, "wr": 9}, {"n": "Immigration law", "o": 3.6, "w": 3.8, "or": 24, "wr": 12}, {"n": "Estate planning", "o": 3.4, "w": 3.6, "or": 31, "wr": 25}], "barsUK": [{"n": "Kitchen & bath remodeling", "o": 4.4, "w": 4.4, "or": 1, "wr": 1}, {"n": "Planned HVAC (boilers)", "o": 4.2, "w": 4.4, "or": 2, "wr": 2}, {"n": "Wedding & event venues", "o": 4.1, "w": 3.9, "or": 3, "wr": 9}, {"n": "Private schools", "o": 3.95, "w": 3.75, "or": 8, "wr": 14}, {"n": "Family law", "o": 3.65, "w": 3.85, "or": 16, "wr": 11}, {"n": "Personal injury law", "o": 3.6, "w": 3.8, "or": 19, "wr": 13}], "swaps": ["US law offices: 166,972 (Census 2022), so Size 3 → 4 for family, immigration, estate-planning and PI law.", "US 'wedding venues near me' $2.85 a click: venue lead spend 3 → 2. 'Landscaping companies near me' $7.61: 4 → 3.", "UK 'wedding venues' $3.15 and 'private schools' $2.78: lead spend 3 → 2.", "UK 'boiler replacement' $21.38 (not £0.80), 'divorce solicitors' $39.49, 'personal injury solicitors' $85.51: lead spend 4 → 5."], "swapResult": ["US: the top three hold (kitchen & bath, planned HVAC, roofing). Family law #10 → #4, PI #12 → #6, immigration #24 → #12; venues #5 → #9, landscaping #4 → #5.", "UK: boilers rise to 4.40, level with kitchen & bath. Roofing #5 → #4; venues #3 → #9; family law #16 → #11; private schools #8 → #14.", "Canada can't be re-run: neither study has Canadian click prices."], "methods": [["How industries were ranked", "45 industries scored 1–5 on 7 weighted criteria (pay, lead spend, size 20% each; site role 15; questions, ad safety 10; room 5). Missing data scored a neutral 3.", "Measured inputs (business counts, Google click prices) plus a fit judgment for website voice.", "Two rounds, five advisors. Round 2 voted on 8 disputed points."], ["Click prices", "Benchmark reports and blogs (LocaliQ, WordStream, Ahrefs via blogs), mostly US.", "Google Ads averages via DataForSEO, 15 Dec 2026: 64 US and 42 UK keywords.", "A UK agency quotes £19.88 for 'boiler installation', backing ours."], ["Business counts", "Census CBP 2023, ISED 2025 (Canada outside Quebec), ONS March 2026.", "Census CBP 2022.", "StatCan Dec 2025, ONS 2026, Ontario school registry, CICC (11,300+ licensed immigration consultants)."], ["Canada", "37 keyword rows: 34 blank, 2 Canada-wide figures it set aside, 1 Ontario bid range.", "No Canadian prices.", "Counts only."], ["Meta ad policy", "A software ad needn't take on its customer's category; a repair offer can trigger Housing.", "Checked Meta's pages: Housing covers UK audiences; Immigration and Education are social-issue topics.", "4 of 5 would declare Housing for an estate-agent campaign."], ["Weak spots", "A neutral 3 for missing counts lifts unknowns like venues; blog prices.", "Click price is a step removed from what a lead is worth; no venue count.", "All AI advisors; agreement between two AI studies is weak evidence."]], "priceLede": "On the 22 US keywords both studies priced, ChatGPT's numbers run lower on 18 and land within 20% of ours on 14. The order is nearly the same (rank correlation 0.89), so the ranking survives either source. Six gaps are large.", "cpc": [{"kw": "movers near me", "cg": 28.58, "ours": 30.66, "d": -7}, {"kw": "moving company", "cg": 34.43, "ours": 37.57, "d": -8}, {"kw": "long distance movers", "cg": 67.82, "ours": 74.89, "d": -9}, {"kw": "storage units near me", "cg": 7.63, "ours": 16.27, "d": -53}, {"kw": "emergency plumber", "cg": 76.38, "ours": 78.78, "d": -3}, {"kw": "plumber near me", "cg": 39.28, "ours": 43.73, "d": -10}, {"kw": "roof replacement", "cg": 30.63, "ours": 37.7, "d": -19}, {"kw": "solar companies near me", "cg": 29.9, "ours": 27.12, "d": 10}, {"kw": "pest control near me", "cg": 32.48, "ours": 30.73, "d": 6}, {"kw": "commercial cleaning services", "cg": 1.8, "ours": 17.46, "d": -90}, {"kw": "house cleaning services", "cg": 11.67, "ours": 12.9, "d": -10}, {"kw": "divorce lawyer", "cg": 29.97, "ours": 35.72, "d": -16}, {"kw": "immigration lawyer", "cg": 14.39, "ours": 16.73, "d": -14}, {"kw": "estate planning attorney", "cg": 7.58, "ours": 9.26, "d": -18}, {"kw": "accountant near me", "cg": 10.5, "ours": 12.8, "d": -18}, {"kw": "insurance agency near me", "cg": 7.0, "ours": 19.01, "d": -63}, {"kw": "managed it services", "cg": 66.69, "ours": 87.97, "d": -24}, {"kw": "used car dealership", "cg": 2.95, "ours": 4.03, "d": -27}, {"kw": "property management companies", "cg": 8.1, "ours": 12.21, "d": -34}, {"kw": "dentist near me", "cg": 13.92, "ours": 14.43, "d": -4}, {"kw": "hair salon near me", "cg": 3.9, "ours": 1.33, "d": 193}, {"kw": "restaurants near me", "cg": 0.85, "ours": 0.58, "d": 47}], "checks": [{"st": "Verified", "c": "ok", "h": "Artificial Outreach after-hours audit", "p": "Real and correctly cited (5 Nov 2026): 462 contractor home pages in 14 US metros. No after-hours way to book or get a reply: remodelers 70%, roofers 63%, electricians 59%, plumbers 38%, HVAC 22%. Only 16% offered chat or text. The author sells booking software and checked home pages only."}, {"st": "Wrong", "c": "bad", "h": "UK 'boiler replacement' at £0.80", "p": "Google Ads puts it at $21.38 a click (DataForSEO, 15 Dec). A UK agency quotes £19.88 for 'boiler installation'. ChatGPT's figure was an Ahrefs number quoted on a blog."}, {"st": "Match", "c": "ok", "h": "Business counts", "p": "25 US industry codes compared, ChatGPT's CBP 2023 against our CBP 2022: median gap 1.5%, largest 6.9% (couriers)."}, {"st": "Filled", "c": "ok", "h": "Counts ChatGPT lacked", "p": "Law offices 166,972; real estate agents and brokers 165,585; beauty salons 82,964; property managers 57,435; new car dealers 21,835; funeral homes 15,375; mortgage brokers 10,957; tutoring 10,285."}, {"st": "No official count", "c": "", "h": "Wedding venues", "p": "US: 26,882 WeddingWire listings, all types including hotels. England and Wales: 7,182 approved premises, 6,068 licensed when the list was published (Oct 2025). Canada outside Quebec: 2,472 WeddingWire.ca listings."}, {"st": "Confirmed", "c": "ok", "h": "Solar", "p": "The 25D homeowner credit is not allowed for spending after 31 Dec 2025 (IRS). Residential installs fell 24% year on year in Q3 2026 (SEIA)."}, {"st": "Verified", "c": "ok", "h": "Meta policy", "p": "Immigration is a social-issue topic in all three markets and Education in the US and Canada, but selling a service to immigration lawyers is Meta's own example of an ad that needs no authorisation. Housing covers UK audiences."}, {"st": "Missing in both", "c": "bad", "h": "Canadian click prices", "p": "34 of ChatGPT's 37 Canadian keyword rows are blank, and we have none. Canadian choices rest on counts and US analogues, so watch Canada's first two weeks closely."}], "planTitle": "January plan: about $190 a day", "planLede": "The media buyer's structure matches the vote. Each industry gets its own ad set with a fixed budget, so spend can't drift to whichever ad homeowners like best. Thirty days comes to about $5,700, plus the UK's 2% location fee.", "plan": [["1. US and Canada (no Quebec)", [["Remodelers and renovators, plus one roofing ad", 45], ["Planned HVAC, plumbing, furnace and heat-pump installs", 40], ["Law firms and immigration consultants", 30]]], ["2. UK", [["Boiler and heat-pump installers", 25], ["Kitchen and bathroom fitters", 20], ["Solicitors", 15]]], ["3. Retargeting, all markets (Leads goal, lead form)", [["Pasted a site but didn't buy, plus agencies", 15]]]], "rules": [["Fixed ad-set budgets", "A campaign budget would pour money into whichever ad consumers like best."], ["Switch at 25 pastes a week", "Once an ad set logs about 25 website pastes a week, optimise it for the paste event."], ["Day-14 swap", "An ad set costing over twice the median per owner paste, or drawing mostly non-business sites, is replaced: venues first, then roofing in the US."], ["No Housing campaign in month one", "If estate agents come later, they get their own Housing-declared campaign so the category can't strip targeting from the others."], ["Plain service copy for law", "Sell to immigration lawyers the way Meta's own example does. Never comment on immigration itself."], ["Show software, not homes", "Remodel and HVAC ads show a contractor's website talking, never a repair offer or a house."], ["Local words", "UK: solicitors, kitchen fitters, boilers. Canada: renovation, furnace. Exclude Quebec, which needs French ads."], ["Tag every pasted URL", "Classify each pasted site by industry to measure cost per qualified paste."]], "testLede": "Both studies are desk research. The council agreed that the first 14 days of real pastes should overrule them, and the skeptic proposed a cheap way to settle law against venues.", "testRules": [["The $1,200 US test", "Three equal ad sets (law, venues, and remodel as the benchmark) at $40 a day for 10 days. Count qualified pastes: a real site in that industry with at least two spoken questions."], ["Kill and promote", "Stop an arm at $400 if it costs over twice remodel's rate or has fewer than 8 qualified pastes ($200 if none). Promote at 1.25× remodel or better with 15+. January flatters law and venues, so repeat a win in spring."], ["Media buyer", "Swap any industry costing over twice the median per owner paste by day 14."], ["Skeptic", "Re-rank if an unlisted industry brings over 15% of qualified pastes from a neutral ad, or if remodel and HVAC demos convert to paid below 3% by day 30."], ["Vertical strategist", "If US venue or design-build ads book qualified demos at half remodel's cost by day 14, they replace law."], ["UK and Canada specialist", "If an industry costs over twice its market's average per qualified demo with no paid sign-up by day 14, swap in roofing (US) or venues (UK, Canada)."], ["Agency lead", "Venues replace roofing if their demo-to-paid rate doubles roofing's in a second-wave test."], ["ChatGPT's open questions", "How much eligible traffic each industry's sites get; whether visitors accept voice and it adds profit; what a paying owner costs to acquire."]], "src": [["ChatGPT deep research: VoiceGun-Research.html (user's file, 15 Dec 2026)", ""], ["US Census Bureau, County Business Patterns", "https://www.census.gov/programs-surveys/cbp.html"], ["Google Ads keyword data via DataForSEO, pulled 15 Dec 2026", "https://dataforseo.com/apis/keywords-data-api"], ["Artificial Outreach: contractor websites after hours (5 Nov 2026)", "https://www.artificialoutreach.com/study/contractor-websites-after-hours-2026"], ["Meta: social issue topics by country", "https://www.facebook.com/business/help/214754279118974"], ["Meta: how social-issue ads are reviewed (immigration-lawyer example)", "https://www.facebook.com/business/help/313752069181919"], ["Meta: Housing special ad category", "https://www.facebook.com/business/help/1198401317374558"], ["IRS: 25D FAQ after Public Law 119-21", "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb"], ["SEIA Solar Market Insight", "https://seia.org/research-resources/us-solar-market-insight/"], ["Blazeo pricing", "https://www.blazeo.com/pricing/"], ["Smith.ai chat pricing", "https://smith.ai/pricing/chat"], ["SRA: transparency in price and service", "https://www.sra.org.uk/solicitors/guidance/transparency-in-price-and-service/"], ["GOV.UK: approved premises list", "https://www.gov.uk/government/publications/civil-marriages-and-partnerships-approved-premises-list"], ["WeddingWire venue directory", "https://www.weddingwire.com/wedding-venues"], ["Ontario private school contact information", "https://data.ontario.ca/dataset/private-school-contact-information"], ["Statistics Canada table 33-10-1095-01", "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310109501"], ["CICC news and insights", "https://college-ic.ca/whats-on/news-insights"], ["BLS QCEW, NAICS 561730 (2025)", "https://data.bls.gov/cew/data/api/2025/a/industry/561730.csv"], ["Law Society of Scotland: 'Divorce Day'", "https://www.lawscot.org.uk/members/journal-hub/articles/divorce-day-marketing-spin-or-genuine-spike/"], ["Finalsite Ask AI (PR Newswire)", "https://www.prnewswire.com/news-releases/hundreds-of-schools-adopt-finalsites-ask-ai-to-deliver-instant-trusted-answers-to-families-302707411.html"]]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('headline').textContent=D.headline;$('lede').textContent=D.lede;$('splitLede').textContent=D.splitLede;
+$('priceLede').textContent=D.priceLede;$('planTitle').textContent=D.planTitle;$('planLede').textContent=D.planLede;$('testLede').textContent=D.testLede;
+$('markets').innerHTML=D.markets.map(m=>`<div class="mk"><h3>${esc(m.name)}<span>${esc(m.note)}</span></h3><ol>${m.items.map((it,i)=>`<li><span class="rk">${i+1}</span><div><b>${esc(it.n)}</b><i>${esc(it.sub)}</i></div><div class="ev">${it.ev.map(e=>`<span${e.hi?' class="hi"':''}>${esc(e.t)}</span>`).join('')}</div></li>`).join('')}</ol></div>`).join('');
+$('figs').innerHTML=D.figs.map(f=>`<div class="fig"><b>${esc(f.b)}</b><span>${esc(f.s)}</span></div>`).join('');
+$('agreeList').innerHTML=D.agree.map(a=>`<div><b>${esc(a.b)}</b><p>${esc(a.p)}</p></div>`).join('');
+const vc={f:'v1',t:'v2',s:'v3'},vw={f:'first wave',t:'test or later',s:'not now'};
+$('splitList').innerHTML=D.split.map(d=>`<article class="d"><div><span class="tag ${d.tagc}">${esc(d.tag)}</span><h3>${esc(d.id)} · ${esc(d.title)}</h3><p>${esc(d.verdict)}</p><div class="votes"><div class="vbar" role="img" aria-label="${esc(d.votes.map(v=>v.n+' '+vw[v.k]).join(', '))}">${d.votes.map(v=>`<span class="${vc[v.k]}" style="flex:${v.n}" data-tip="${esc(v.who)}">${v.n}${v.n>1?' '+vw[v.k]:''}</span>`).join('')}</div><p class="who">${esc(d.who)}</p></div></div><div class="pos"><div><b>ChatGPT:</b> ${esc(d.cg)}</div><div><b>Our research:</b> ${esc(d.ours)}</div><div><b>Evidence:</b> ${esc(d.ev)}</div></div></article>`).join('');
+const px=v=>((v-3)/2*100).toFixed(1);
+const db=b=>{const a=Math.min(b.o,b.w),z=Math.max(b.o,b.w);return `<div class="br"><div class="nm">${esc(b.n)}<span>${b.o.toFixed(2)} → ${b.w.toFixed(2)} · #${b.or} → #${b.wr}</span></div><div class="dax" data-tip="ChatGPT ${b.o.toFixed(2)} (#${b.or}); with our figures ${b.w.toFixed(2)} (#${b.wr})"><i class="seg" style="left:${px(a)}%;width:${(px(z)-px(a)).toFixed(1)}%"></i><i class="dot old" style="left:${px(b.o)}%"></i><i class="dot new" style="left:${px(b.w)}%"></i></div></div>`};
+const ticks='<div class="ticks"><span>3.0</span><span>3.5</span><span>4.0</span><span>4.5</span><span>5.0</span></div>';
+$('barsUS').innerHTML=D.barsUS.map(db).join('')+ticks;$('barsUK').innerHTML=D.barsUK.map(db).join('')+ticks;
+$('swaps').innerHTML=D.swaps.map(s=>`<li>${esc(s)}</li>`).join('');$('swapResult').innerHTML=D.swapResult.map(s=>`<li>${esc(s)}</li>`).join('');
+$('methods').tBodies[0].innerHTML=D.methods.map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('');
+$('cpc').tBodies[0].innerHTML=D.cpc.slice().sort((a,b)=>a.d-b.d).map(r=>{const w=Math.min(Math.abs(r.d),100)/2,s=r.d<0?`right:50%;width:${w}%;background:var(--blue)`:`left:50%;width:${w}%;background:var(--pink)`;return `<tr><td>${esc(r.kw)}</td><td class="n">$${r.cg.toFixed(2)}</td><td class="n">$${r.ours.toFixed(2)}</td><td><div class="gap" data-tip="ChatGPT is ${Math.abs(r.d)}% ${r.d<0?'lower':'higher'} than ours"><span class="ax"><i style="${s}"></i></span><b>${r.d>0?'+':''}${r.d}%</b></div></td></tr>`}).join('');
+$('checks').innerHTML=D.checks.map(c=>`<div class="ck"><span class="st ${c.c}">${esc(c.st)}</span><h3>${esc(c.h)}</h3><p>${esc(c.p)}</p></div>`).join('');
+let tot=0;$('planTable').tBodies[0].innerHTML=D.plan.map(([c,rows])=>rows.map((r,i)=>{tot+=r[1];return `<tr>${i?'':`<td rowspan="${rows.length}"><b>${esc(c)}</b></td>`}<td>${esc(r[0])}</td><td class="n">$${r[1]}</td></tr>`}).join('')).join('')+`<tr><td colspan="2"><b>Total</b></td><td class="n"><b>$${tot}</b></td></tr>`;
+const rl=a=>a.map(([b,p])=>`<p><b>${esc(b)}.</b> ${esc(p)}</p>`).join('');$('rules').innerHTML=rl(D.rules);$('testRules').innerHTML=rl(D.testRules);
+$('srcList').innerHTML=D.src.map(([t,u])=>`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</li>`).join('');
+const tip=document.createElement('div');tip.className='tip';tip.setAttribute('role','tooltip');document.body.appendChild(tip);let cur=null;
+document.addEventListener('pointerover',e=>{const t=e.target.closest&&e.target.closest('[data-tip]');if(!t){tip.classList.remove('on');cur=null;return}cur=t;tip.textContent=t.dataset.tip;tip.classList.add('on')});
+document.addEventListener('pointermove',e=>{if(!cur)return;const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+14,y=e.clientY+14;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y+h>innerHeight-8)y=e.clientY-h-14;tip.style.left=Math.max(8,x)+'px';tip.style.top=Math.max(8,y)+'px'});
+
+}
+</script>

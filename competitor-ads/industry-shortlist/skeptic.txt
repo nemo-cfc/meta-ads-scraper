@@ -1,0 +1,26 @@
+**Method.** Neither has a track record. ChatGPT's criteria are closer to the outcome, but its inputs are guesses. One notch on a 20%-weight criterion (0.20) is as big as most rank gaps, and setting Size to 3 when it's missing rewards unknowns (venues). Ours uses measured inputs, but CPC is a step removed. Both rest on AI judgment over overlapping sources, so their agreement is weak evidence. Act on it (remodel, planned HVAC/boilers) and test the rest.
+
+**Votes**
+- **D1 Law: middle.** A US test arm (family, estate planning). Keep "immigration" out of copy: Meta lists it as a social issue in all three markets ([Meta](https://www.facebook.com/business/help/214754279118974)).
+- **D2 Venues: middle.** US test arm only; its rank rests on a default Size.
+- **D3 UK agents: adopt ChatGPT.** A $500 Housing campaign can't be read, and enquiries go via Rightmove/Zoopla.
+- **D4 Landscaping: middle.** Second wave, design-build only.
+- **D5 Canadian private schools: skip.** Small pool, and Education is a listed social issue in Canada.
+- **D6 Resellers: none in month 1.** A few Scale sales can't be read. Route multi-site testers to follow-up.
+- **D7: confirm.** Residential solar fell 24% year on year in Q3 2026 ([SEIA](https://seia.org/research-resources/us-solar-market-insight/)). Cars sell on marketplaces.
+- **D8 Roofing: keep ours.** Second wave, US only. UK clicks at $7.53 suggest low lead value.
+
+**Test for D1/D2.** Three equal US ad sets (law, venues, and remodel as the benchmark) at $40/day for 10 days, about $1,200. Measure cost per qualified paste: a real site in that vertical, with 2+ spoken questions. Kill an arm at $400 if it costs over 2× remodel or has under 8 qualified pastes (at $200 if none). Promote at 1.25× or better with 15+. January flatters both (divorce season, engagements), so repeat any win in spring.
+
+**Artificial Outreach audit: verified** ([study, 5 Nov 2026](https://www.artificialoutreach.com/study/contractor-websites-after-hours-2026)).
+- 462 of 552 contractor home pages in 14 metros. 16% offered chat or text; 42% offered online booking.
+- No after-hours route: remodel 70% (n=87), roofing 63% (90), electrical 59% (105), plumbing 38% (87), HVAC 22% (93).
+- Caveats: a booking-software vendor, home pages only, a gap rather than demand, no law or venues.
+- It separates plumbing from HVAC and covers electricians, which we missed.
+
+**First wave (~$6,000)**
+- **US:** remodel; planned HVAC/plumbing; law or venues (whichever wins the test).
+- **Canada:** renovation; furnace/heat pump; family and estate lawyers.
+- **UK:** boiler/heat pump; kitchen and bathroom fitters; solicitors (family, wills and probate).
+
+**What would change my mind:** an unlisted vertical above 15% of the neutral ad's qualified pastes, or remodel/HVAC demo-to-paid below 3% by day 30. Then I'd re-rank on our funnel data.

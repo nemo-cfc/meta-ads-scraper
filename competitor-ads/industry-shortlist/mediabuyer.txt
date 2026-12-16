@@ -1,0 +1,31 @@
+**Votes**
+- **D1 Middle.** Law stays in the first wave, but as family law in all three markets, plus estate planning in the US and wills and probate ("private client") in the UK. Immigration moves to the second wave. Meta lists Immigration as a social issue in the US, Canada and the UK, so immigration ads risk rejection or need "Paid for by" political-ad authorisation (https://www.facebook.com/business/help/214754279118974). Family-law firms report a rise in enquiries every January (https://www.lawscot.org.uk/members/journal-hub/articles/divorce-day-marketing-spin-or-genuine-spike/).
+- **D2 Middle: second wave, first reserve.** December is the most popular month to propose (https://www.theknot.com/content/how-to-propose-survey), so January to March is venue enquiry season. But the top question, "is my date free?", needs a live calendar that an agent trained on web pages doesn't have, and there is no count of venues.
+- **D3 Adopt ChatGPT: not first wave.** A Housing-declared campaign must stand alone, and the category applies in the UK (https://www.facebook.com/business/help/1198401317374558). Our UK budget would leave it about $10/day. UK estate-agent clicks at $4.95 suggest the money sits with the property portals, not agents' own sites.
+- **D4 Middle: second wave, design-build and hardscape only, from February.** A "landscapers" hook also reaches 538k one-person crews (no staff), mostly lawn maintenance.
+- **D5 Keep ours: skip.** The pool is tiny, schools buy by committee, and Education is on Meta's Canadian social-issue list (same link as D1).
+- **D6 None in month 1.** Agencies show themselves by pasting several client sites; retarget them with the $29.90-a-site resale offer.
+- **D7 Confirm the demotion.** The 25D homeowner solar credit ended for spending after 2025 (https://www.energysage.com/news/solar-tax-credit-ending-questions-answered/). Used car dealers' finance questions risk Meta's US financial-products category.
+- **D8 Middle: US only,** as one extra ad inside the remodel ad set. Roofing in Canada and the UK is in its winter off-season.
+
+**First wave, in order**
+- **US:** kitchen and bath remodelers (plus one roofing ad); planned HVAC and plumbing installs; family and estate-planning law.
+- **Canada:** renovation; furnace and heat-pump installs; family law.
+- **UK:** boiler and heating installers; kitchen and bathroom fitters; family and private-client solicitors.
+
+**What would change my mind:** the day-14 data. A vertical that costs more than twice the median per website pasted by an owner, or whose visitors mostly paste non-business sites, gets swapped for venues.
+
+**Structure: about $190/day, so $5,700 plus the UK fee**
+With Landing Page Views and Leads goals, detailed targeting is only a suggestion, so each industry's ad set is defined by its own ads and its own landing page. One ad set per industry is still affordable, because landing-page views come cheaply enough for each ad set to leave the learning phase. Use fixed ad-set budgets: a campaign-level budget would pour money into whichever ad appeals most to consumers.
+
+| Campaign | Ad set | $/day |
+|---|---|---|
+| 1. US + Canada minus Quebec | Remodel | 45 |
+| | HVAC | 40 |
+| | Law | 30 |
+| 2. UK | Boiler | 25 |
+| | Kitchen and bath | 20 |
+| | Solicitors | 15 |
+| 3. Retargeting, all markets (Leads goal, lead form) | People who pasted but haven't paid, plus agencies | 15 |
+
+Once an ad set logs about 25 pastes a week, switch its optimization to the paste event. No Housing campaign in month 1. If property comes later, it gets its own Housing-declared campaign, so the category can't remove the minimum age and audience suggestions from the other campaigns.

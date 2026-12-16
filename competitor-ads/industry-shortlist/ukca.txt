@@ -1,0 +1,31 @@
+VOTES
+
+D1 Law: Keep ours, first wave. ChatGPT's default size score of 3 undercounts law: UK solicitors 13,185 (ONS); Canadian law firms outside Quebec 15,411 (StatCan). US: family, immigration (not personal injury). Canada: immigration consultants, then family. UK: conveyancing, probate (the SRA makes firms publish prices, which Riya can read out), family; immigration only with a no-advice script. The UK January "Divorce Day" spike is real but partly hype: https://www.lawscot.org.uk/members/journal-hub/articles/divorce-day-marketing-spin-or-genuine-spike/
+
+D2 Venues: Middle. Second wave, live by February for engagement season. Couples ask "is my date free?", which needs a calendar Riya doesn't have.
+
+D3 UK estate and letting agents: Keep ours. First wave, own campaign, declare Housing (item 5).
+
+D4 US landscaping/design-build: Middle. Second wave in March; January is off-season, and most firms are mowing crews.
+
+D5 Canada private schools: Middle. Second wave in August, before fall open houses; 137 of Ontario's 1,685 are online-only.
+
+D6 Resellers: None in month 1. $6,000 can't fund another campaign through Meta's learning phase. Add a Scale-plan agency ad to each prospecting ad set. 95% of UK computer consultancies have under 10 staff (ONS).
+
+D7: Confirm both. Solar's 25D credit "will not be allowed for any expenditures made after December 31, 2025": https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb . Used-car stock changes daily, so answers from the dealer's pages go stale.
+
+D8 Roofing: US only, ranked fourth and first to swap in. UK: 95% of roofers have under 10 staff, and clicks cost $7.53. Canada: 3,713 roofers with staff, and snow.
+
+FINAL FIRST WAVE ($3,400 US+Canada, $2,000 UK, $600 retargeting)
+US: kitchen/bath remodelers; family and immigration law; HVAC replacement installs.
+Canada (no Quebec): renovation/kitchen and bath; immigration consultants and lawyers; furnace and heat-pump installers.
+UK: boiler and heat-pump installers; solicitors (family, conveyancing, probate); estate and letting agents (Housing campaign).
+
+What would change my mind: if by day 14 an industry's cost per qualified demo is over twice its market average with no paid sign-up, swap in roofing (US) or venues (UK, Canada).
+
+EXTRA TASK
+1. UK: ISC has 1,455 schools and 526,611 pupils: https://www.isc.co.uk/media/5rmduu0j/2026-06-isc-census-2026.pdf . All independent schools, England alone: 2,497: https://explore-education-statistics.service.gov.uk/find-statistics/school-pupils-and-their-characteristics/2025-26 . Canada has no national count. Ontario's registry lists 1,685: https://data.ontario.ca/dataset/private-school-contact-information . StatCan: 1,806 schools with staff outside Quebec, which may include some school boards: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310109501
+2. CICC: "over 11,300 licensees", up from about 6,700: https://college-ic.ca/whats-on/news-insights
+3. England and Wales: 7,182 approved wedding premises, about 6,100 still licensed on the October 2025 list: https://www.gov.uk/government/publications/civil-marriages-and-partnerships-approved-premises-list . Canada has no official count. The closest code, caterers (which includes banquet halls), has 1,716 firms with staff outside Quebec (StatCan link above).
+4. £0.80 fails. A UK agency puts "boiler installation" at £19.88 a click, in line with our $21.38: https://www.facebook.com/UnavoidableM/posts/boiler-installation-costs-1988-per-click-on-google-adsfor-a-heating-engineer-tha/1653632953442696/
+5. Not by the letter of the rule. Housing covers ads promoting "a housing opportunity or related service", including "Real estate and house hunting services", for audiences in "the United States, Canada or certain parts of Europe" (the UK is listed). Without the declaration "your ad may be rejected": https://www.facebook.com/business/help/1198401317374558 . Creative aimed at estate agents risks being flagged as housing. Declaring costs little: we lose the 25+ age floor and audience exclusions, but keep conversion optimisation. Declare.

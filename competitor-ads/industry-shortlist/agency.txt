@@ -1,0 +1,25 @@
+VOTES
+D1 Law: keep ours, first wave. ChatGPT's model puts family law #6 with our 166,972-office count, and firms already pay for chat (below). US: family, immigration, estate. Canada: immigration consultants and lawyers. UK: family, immigration, conveyancing. No PI (human intake).
+D2 Venues: middle, second wave. Their AI already sits in CRMs and marketplaces they pay for (below).
+D3 UK estate agents: adopt ChatGPT. Not first wave, and no Housing declaration: we sell software, not housing. Homeflow sells "AI Live Chat" with its agent sites (our teardown).
+D4 US landscaping: middle. Design-build joins the remodel creative now; landscaping waits for March. Skip lawn care (job software bundles AI receptionists).
+D5 Canadian private schools: keep ours, skip. Finalsite serves 7,000+ schools and sells its own Ask AI (prnewswire.com/news-releases/hundreds-of-schools-adopt-finalsites-ask-ai-to-deliver-instant-trusted-answers-to-families-302707411.html).
+D6 Resellers: middle. One campaign pooled across all three markets (25%), gated on white-label, a multi-client dashboard and 20-30% recurring referral; if not live, none in month 1.
+D7: confirm both. 25D ended 31 Dec 2025 (irs.gov/credits-deductions/residential-clean-energy-credit); dealer platforms bundle chat (CarNow, our teardown).
+D8 Roofing: middle. US only (63% lacked an after-hours route; $228 CPL). Canada: inside the renovation creative. UK: no; cheap clicks, marketplace-led.
+
+FIRST WAVE ($6,000: owners $3,600 split US 55/UK 30/CA 15, one campaign per market with industry creative sets; resellers $1,500; retargeting $900)
+US: 1) kitchen & bath remodelers (+design-build), 2) law: family, immigration, estate, 3) roofing.
+Canada: 1) renovation and roofing, 2) immigration consultants and lawyers, 3) furnace/heat-pump installs.
+UK: 1) boiler/heat-pump installers, 2) solicitors: family, immigration, conveyancing, 3) kitchen and bathroom fitters. Managed IT and web agencies: reseller campaign.
+Trades now outrank law: 70% of remodeler sites lack an after-hours route (vendor audit); law firms must switch from paid chat.
+Would change my mind: venue demo-to-paid at twice roofing's in a second-wave test (venues replace roofing), or white-label not live at launch (reseller $1,500 moves to owners).
+
+EXTRA TASK
+1. Law chat:
+- Smith.ai: $140/month for 20 chats, $300/50, $600/120, or $10 a chat (g2.com/products/smith-ai-live-chat/pricing; smith.ai/pricing/chat).
+- Ngage: unpublished; charges per "qualified" lead after an activation fee; part of Martindale-Avvo (lawyerist.com/reviews/virtual-receptionists-outsourced-staffing/ngage-live-chat/). Market rate $30-40 per qualified lead (attorneyjournals.com/the-best-live-chat-services-for-law-firms-in-2026).
+- Blazeo: managed chat from $49/month (sites under 500 visitors); voice AI from $249 for 125 minutes (blazeo.com/pricing/).
+Our Starter matches Blazeo's entry price, so pitch voice and no per-lead fees, not "cheaper".
+2. Venues: VenueAI from $399/month by inquiry volume (vendor page: venueai.com/best-ai-tools-for-wedding-venues/). Perfect Venue $199-339/month per location, with AI Reply (perfectvenue.com). Tripleseat: quote-only, own "Tripleseat Intelligence", plus voice-AI partner AddSalt (tripleseat.com/partners/addsalt/).
+3. I found no ServiceTitan-style venue website platform; AI sits in event CRMs (above) and The Knot's vendor-inbox auto-reply (businesswire.com/news/home/20250724019488/en/). Venue channel: a Tripleseat partner listing like AddSalt's, not Meta.
