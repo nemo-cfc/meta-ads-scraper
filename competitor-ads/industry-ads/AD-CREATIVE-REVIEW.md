@@ -33,27 +33,13 @@ Facebook page [ZipTier](https://facebook.com/ziptier), page id 1316173111580705.
 - **Of VoiceGun's industries, ZipTier covers remodelers, HVAC and consumer law.** It doesn't target the UK, solicitors, immigration, or family and estate law.
 - **No voice.** ZipTier sells text chat plus live chat, and no ad mentions voice or a demo on the visitor's own site. The ad descriptions say "Start free, no code".
 
-## 2. The two agencies
+## 2. Agencies left out
 
-**StoneSystems** (pages "StoneSystems" and "StoneSystems Contractors"), US home-service contractors.
-- About 168 live ads: 144 on the main page and 24 on the second. We read 54 of them, and the second page of results repeated the same video template, so we stopped there.
-- **Format:** almost all are founder-style video, under the headline "Home Service Contractors 🛑" or "🎄CONTRACTORS🎄 Get Your FREE Website".
-- **Copy:** "No door knocking… No relying on word-of-mouth… I want to present our Gift to you, FREE Website ALL Done-For-You… missed-call text back, 20–100+ Google reviews, webchat gets texts to your phone through your website's AI chatbot… (6 Spots Left)… Talk Soon, Kai".
-- **A newer image ad (from 7 Dec) is all price:** "Here's the whole bill… Total: $297/mo. Cancel anytime… 3,000+ contractors."
-- **Selling points:** a free website, a bundle of tools, false scarcity, a named founder and a $297 monthly price. The chatbot is one bullet among several.
-- **Longevity:** many of these ads have been running since 7 Oct 2025, more than 14 months. An agency that keeps ads up that long is almost certainly profitable on them.
-
-**Ignition Systems**, US law firms.
-- 11 live video ads with two copy variants: three from 22 Oct, and eight added on 15–16 Dec, so they are scaling up.
-- **Headline:** "Law Firm Owners: Re-Ignite Old Leads For Free".
-- **Copy:** "No more hiring intake staff… No more inquiries sitting unanswered over the weekend… We build intake systems for the biggest names… Brad Bernstein… Jacob Sapochnick (2M+ followers)… $497/mo: an AI-responsive website that answers every inquiry in under 60 seconds, 24/7… dormant database re-ignited…"
-- **The offer is free reactivation of old leads.** The website AI is part of a $497 monthly bundle, sold on the name recognition of well-known lawyer clients. Jacob Sapochnick is an immigration lawyer.
+StoneSystems (US home-service contractors, $297/mo) and Ignition Systems (US law firms, $497/mo) also run Meta ads that mention website AI. Their ads sell an agency package: a new website, Google reviews, missed-call text-back and automation, with the AI chatbot as one bullet among several. None of their ads sells a website widget on its own, so they are left out of this review and the counts below. Their pulled ads stay in `agency-ads.csv` for reference.
 
 ## 3. Patterns across all competitor ads
 
-This section covers 650 ads from 26 advertisers:
-- the 585 website-agent ads collected earlier (`competitor-ads/website-agents/ads.csv`: Text, MachineAvatars, Zipchat, Tidio, CrafterQ, Minimoes, Wizybot, Homeflow and 16 smaller advertisers);
-- plus the StoneSystems and Ignition ads above.
+This section covers the 585 website-agent ads from 24 widget vendors collected earlier (`competitor-ads/website-agents/ads.csv`: Text, MachineAvatars, Zipchat, Tidio, CrafterQ, Minimoes, Wizybot, Homeflow and 16 smaller advertisers).
 
 ZipTier's 14 ads are described in section 1.
 
@@ -61,30 +47,30 @@ Themes were tagged by keyword matching over each ad's headline and copy, so trea
 
 | Theme | Ads | Who leans on it |
 |---|---|---|
-| Free trial, free plan or free demo | 266 | Tidio, Text, CrafterQ, StoneSystems, MachineAvatars, Homeflow, Ignition and 15 more. This is the default offer. |
-| Open 24/7, after hours, "while you sleep" | 191 | MachineAvatars, Tidio, Ignition, Homeflow, CrafterQ, ZipTier |
+| Free trial, free plan or free demo | 222 | Tidio, Text, CrafterQ, MachineAvatars, Homeflow and 15 more. This is the default offer. |
+| Open 24/7, after hours, "while you sleep" | 180 | MachineAvatars, Tidio, Homeflow, CrafterQ, Kavchat, ZipTier |
 | Fast setup, no code, "live in 5 minutes" | 173 | MachineAvatars, CrafterQ, Text, Zipchat, Kavchat |
-| Names an industry | 158 | StoneSystems, CrafterQ (contractors), Wizybot (Shopify), Ignition (law), MachineAvatars (clinics), ZipTier |
+| Names an industry | 95 | CrafterQ (contractors), Wizybot (Shopify), MachineAvatars (clinics), Tidio, Zipchat, ZipTier |
 | Voice, avatar or "your site talks" | 150 | Almost all MachineAvatars (avatar video). Then Minimoes, Text ("Give your website a voice"), CrafterQ, OpsYogi, Avarole |
-| Visitors leave or leads are missed | 112 | StoneSystems, CrafterQ, MachineAvatars, Ignition, Text, Zipchat |
-| Books meetings, estimates or consultations | 94 | Tidio, MachineAvatars, Homeflow, Ignition, ZipTier |
+| Visitors leave or leads are missed | 67 | CrafterQ, MachineAvatars, Text, Zipchat |
+| Books meetings, estimates or consultations | 83 | Tidio, MachineAvatars, Homeflow, Minimoes, ZipTier |
 | Your existing traffic or paid clicks | 80 | Mostly Text ("$150M+ started in a chat", "Get more from the clicks you pay for"), then Tidio, Homeflow, ZipTier |
-| Price stated in the ad | 46 | Homeflow, Ignition ($497), StoneSystems ($297), Smartsupp ("50% off", "€0.16 a conversation") |
+| Price stated in the ad | 27 | Homeflow, Smartsupp ("50% off", "€0.16 a conversation"), Zipchat |
 | "AI sales rep" or "salesperson" framing | 15 + 11 ZipTier | ZipTier, OpsYogi, Leadgrab, Web Salesperson |
-| Receptionist, front desk or intake framing | 13 | Ignition, Mainstay, Tapin |
+| Receptionist, front desk or intake framing | 2 | Mainstay, Tapin |
 
-- **Formats:** 339 video, 210 image, 90 dynamic (catalogue/DCO), 9 carousel.
-- **CTAs:** mostly "Learn more" (297) and "See details" (135). "Sign up" appears on 63; "Book now" and "Get quote" are rare.
+- **Formats:** 279 video, 209 image, 89 dynamic (catalogue/DCO), 6 carousel.
+- **CTAs:** mostly "Learn more" (232) and "See details" (135). "Sign up" appears on 63; "Book now" and "Get quote" are rare.
 
 **Takeaways for VoiceGun:**
 1. **The market's ads say the same few things.** "Free, 24/7, set up in minutes, stop losing visitors" is in almost every ad, so VoiceGun can't win on those claims alone.
 2. **"Paste your URL" demos exist, but only for online stores.** Text ("Paste your URL and it reads your catalog in 30 seconds"; "paste your own store's url and see what it says") and Zipchat ("Enter your URL and see how Zipchat's AI agent would answer your shoppers") run them, in text chat. No ad offers that demo to contractors, law firms or other service businesses, and none uses voice. An earlier draft of this note said nobody advertised this demo; that was wrong.
 3. **Voice is nearly unclaimed outside avatar products.** The only heavy user is MachineAvatars, and its ads sell avatar video. Plain "your website answers out loud" is open.
-4. **The vertical formula is proven by ZipTier and the agencies.** Headline names the industry, the first line names that industry's specific loss, the ad ends with the booked outcome, and the link goes to an industry page. VoiceGun's ad sets for each industry should use the same structure, adding voice and a live demo on the prospect's own site.
-5. **Agencies own contractors and law at around $300–$500 a month.** They sell bundles: a website, reviews and text-back. A $49–$99 standalone widget with a live demo on the prospect's own site is a clear contrast. Lead with the low price and not having to rebuild your website.
-6. **UK and Canada have almost no ads like these.** No UK or Canadian competitor ad turned up that names these industries.
+4. **ZipTier shows the vertical formula.** Headline names the industry, the first line names that industry's specific loss, the ad ends with the booked outcome, and the link goes to an industry page. VoiceGun's ad sets for each industry should use the same structure, adding voice and a live demo on the prospect's own site.
+5. **UK and Canada have almost no ads like these.** No UK or Canadian competitor ad turned up that names these industries.
 
 ## Files
 
-- Raw pulls (scratch, not committed): ZipTier, StoneSystems and Ignition Systems responses from adyntel.
+- Raw pulls (scratch, not committed): ZipTier responses from adyntel.
+- `agency-ads.csv`: the excluded StoneSystems and Ignition ads, kept for reference.
 - Earlier datasets: `../website-agents/ads.csv`, `../website-agents/featured-ads.csv`, `deep-check.csv`.
