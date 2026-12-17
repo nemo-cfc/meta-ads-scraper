@@ -39,7 +39,7 @@ StoneSystems (US home-service contractors, $297/mo) and Ignition Systems (US law
 
 ## 3. Patterns across all competitor ads
 
-This section covers the 585 website-agent ads from 24 widget vendors collected earlier (`competitor-ads/website-agents/ads.csv`: Text, MachineAvatars, Zipchat, Tidio, CrafterQ, Minimoes, Wizybot, Homeflow and 16 smaller advertisers).
+This section covers 583 of the 585 website-agent ads from 23 widget vendors collected earlier (`competitor-ads/website-agents/ads.csv`: Text, MachineAvatars, Zipchat, Tidio, CrafterQ, Minimoes, Wizybot, Homeflow and 15 smaller advertisers). Delta Media Group's 2 ads are left out: its AI chat is sold as part of its real estate website product. Every landing page in this set was checked; Homeflow's and OpsYogi's ads here all go to their website-chat pages, and Maurie AI's to its website AI-agent page.
 
 ZipTier's 14 ads are described in section 1.
 
@@ -59,8 +59,8 @@ Themes were tagged by keyword matching over each ad's headline and copy, so trea
 | "AI sales rep" or "salesperson" framing | 15 + 11 ZipTier | ZipTier, OpsYogi, Leadgrab, Web Salesperson |
 | Receptionist, front desk or intake framing | 2 | Mainstay, Tapin |
 
-- **Formats:** 279 video, 209 image, 89 dynamic (catalogue/DCO), 6 carousel.
-- **CTAs:** mostly "Learn more" (232) and "See details" (135). "Sign up" appears on 63; "Book now" and "Get quote" are rare.
+- **Formats:** 279 video, 207 image, 89 dynamic (catalogue/DCO), 6 carousel.
+- **CTAs:** mostly "Learn more" (230) and "See details" (135). "Sign up" appears on 63; "Book now" and "Get quote" are rare.
 
 **Takeaways for VoiceGun:**
 1. **The market's ads say the same few things.** "Free, 24/7, set up in minutes, stop losing visitors" is in almost every ad, so VoiceGun can't win on those claims alone.
